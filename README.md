@@ -1,6 +1,6 @@
 ## <p align="center"> HI
-#### <p align="center"> limbus touhou hoemescuck
-#### <p align="center"> everybody iwc im sooo sorry
+#### <p align="center"> limbus touhou hoemescuck pls
+#### <p align="center"> barely play Dont talk to me
 #### <p align="center"> MY FAVOURITES ARE LCB167 AND LCB2412.
 #### <p align="center"> HONGCLIFFSANG AND RYOUTIFAUST. AHHHHH!
 #### <p align="center"> I HATE HONG LU
